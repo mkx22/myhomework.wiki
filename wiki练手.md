@@ -1,2 +1,2 @@
-Welcome to the myhomework wiki!
-让我来看看wiki怎么写
+我要换行\n
+换行
