@@ -1,1 +1,1 @@
-szd我不是百度
+[term1](https://github.com/mkx22/myhomework/wiki/term1)
