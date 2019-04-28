@@ -1,1 +1,1 @@
-[term1](https://github.com/mkx22/myhomework/wiki/term1)
+# term1
